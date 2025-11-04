@@ -21,19 +21,19 @@ API Testing-              Postman
 Version Control-	          Git & GitHub
 
 🧩 Future Improvements--
-🔒 Add authentication and authorization (Spring Security + JWT)
-📱 Add responsive UI for mobile view
-📦 Add product image uploads and reviews
-📈 Integrate analytics dashboard for admin
+🔒 Add authentication and authorization (Spring Security + JWT),
+📱 Add responsive UI for mobile view,
+📦 Add product image uploads and reviews,
+📈 Integrate analytics dashboard for admin.
 
 📄 License
 This project is open-source and available under the MIT License.
 
 ❤️ Acknowledgments
 Thanks to:
-Razorpay for easy payment integration
-Spring Boot and React communities for excellent tooling
-MySQL and Postman for development and testing support
+Razorpay for easy payment integration,
+Spring Boot and React communities for excellent tooling,
+MySQL and Postman for development and testing support.
 
 
 Dileep Kumar CH
